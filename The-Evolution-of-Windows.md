@@ -1,4 +1,4 @@
-#** The Evolution of Windows**
+# The Evolution of Windows
 
 ## This Wiki will explain the evolution of Windows...
 
